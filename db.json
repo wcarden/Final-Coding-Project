@@ -1,0 +1,130 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "Melee",
+      "description": "Focuses on close-range combat with swords, spears, and yoyos.",
+      "primaryWeapons": [
+        "Swords",
+        "Spears",
+        "Boomerangs",
+        "Yoyos",
+        "Flails"
+      ],
+      "armorSets": [
+        "Copper Armor",
+        "Molten Armor",
+        "Turtle Armor",
+        "Solar Flare Armor"
+      ],
+      "recommendedAccessories": [
+        "Warrior Emblem",
+        "Fire Gauntlet",
+        "Frozen Shield"
+      ]
+    },
+    {
+      "id": 1,
+      "name": "Ranged",
+      "description": "Specializes in bows, guns, and consumable ammo for long-distance damage.",
+      "primaryWeapons": [
+        "Bows",
+        "Guns",
+        "Repeaters",
+        "Launchers"
+      ],
+      "armorSets": [
+        "Necro Armor",
+        "Shroomite Armor",
+        "Vortex Armor"
+      ],
+      "recommendedAccessories": [
+        "Ranger Emblem",
+        "Magic Quiver",
+        "Sniper Scope"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mage",
+      "description": "Uses mana to cast powerful magic attacks with wands, tomes, and staves.",
+      "primaryWeapons": [
+        "Magic Staffs",
+        "Spell Tomes",
+        "Wands",
+        "Magic Guns"
+      ],
+      "armorSets": [
+        "Jungle Armor",
+        "Spectre Armor",
+        "Nebula Armor"
+      ],
+      "recommendedAccessories": [
+        "Sorcerer Emblem",
+        "Celestial Cuffs",
+        "Mana Flower"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Summoner",
+      "description": "Relies on minions and sentries to deal damage while supporting with whips.",
+      "primaryWeapons": [
+        "Whips",
+        "Summoning Staves",
+        "Sentries"
+      ],
+      "armorSets": [
+        "Bee Armor",
+        "Tiki Armor",
+        "Stardust Armor"
+      ],
+      "recommendedAccessories": [
+        "Summoner Emblem",
+        "Pygmy Necklace",
+        "Necromantic Scroll"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Hybrid",
+      "description": "Combines gear and abilities from multiple classes for flexibility.",
+      "primaryWeapons": [
+        "Any mix of melee, ranged, magic, or summon"
+      ],
+      "armorSets": [
+        "Obsidian Armor",
+        "Hallowed Armor",
+        "Crystal Assassin Armor"
+      ],
+      "recommendedAccessories": [
+        "Avenger Emblem",
+        "Celestial Shell",
+        "Ankh Shield"
+      ]
+    }
+  ],
+  "builds": [
+    {
+      "id": 0,
+      "type": "Melee",
+      "weapon": "Swords",
+      "armor": "Molten Armor",
+      "accessory": "Fire Gauntlet"
+    },
+    {
+      "id": 1,
+      "type": "Mage",
+      "weapon": "Wands",
+      "armor": "Jungle Armor",
+      "accessory": "Sorcerer Emblem"
+    },
+    {
+      "type": "Summoner",
+      "weapon": "Summoning Staves",
+      "armor": "Tiki Armor",
+      "accessory": "Necromantic Scroll",
+      "id": 5
+    }
+  ]
+}
