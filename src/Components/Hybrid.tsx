@@ -25,6 +25,7 @@ export default function Hybrid() {
             fetchHybrid()
         }, [])
     
+        //what is being returned and what the user sees
         return (
             <>
                 {!hybridData ? <p>Loading...</p> :

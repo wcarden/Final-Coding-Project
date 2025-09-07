@@ -25,6 +25,7 @@ export default function Summoner() {
             fetchSummoner()
         }, [])
     
+        //what is being returned and what the user sees
         return (
             <>
                 {!summonerData ? <p>Loading...</p> :

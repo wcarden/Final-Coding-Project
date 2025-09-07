@@ -25,6 +25,7 @@ export default function Melee() {
         fetchMelee()
     }, [])
 
+    //what is being returned and what the user sees
     return (
         <>
             {!meleeData ? <p>Loading...</p> :

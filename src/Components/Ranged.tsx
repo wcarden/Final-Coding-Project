@@ -25,6 +25,7 @@ export default function Ranged() {
         fetchRanged()
     }, [])
 
+    //what is being returned and what the user sees
     return (
         <>
             {!rangedData ? <p>Loading...</p> :

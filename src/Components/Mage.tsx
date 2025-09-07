@@ -25,6 +25,7 @@ export default function Mage() {
         fetchMage()
     }, [])
 
+    //what is being returned and what the user sees
     return (
         <>
             {!mageData ? <p>Loading...</p> :

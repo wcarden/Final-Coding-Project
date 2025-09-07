@@ -54,6 +54,7 @@ const router = createBrowserRouter([
   }
 ])
 
+//router
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <RouterProvider router={router}/>

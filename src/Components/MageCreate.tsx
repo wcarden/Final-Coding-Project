@@ -1,5 +1,6 @@
 import { useState } from "react"
 
+//function that is being exported to the main class page
 export default function MageCreate() {
     const [isCreating, setIsCreating] = useState(false)
     const [error, setError] = useState<null | string>(null)
@@ -7,6 +8,7 @@ export default function MageCreate() {
     const [armor, setArmor] = useState("")
     const [accessory, setAccessory] = useState("")
 
+    //this function is what updates the json server with the new information from the form
     const addToBuild = async () => {
         const mageType = {
             type: "Mage",
@@ -36,6 +38,7 @@ export default function MageCreate() {
         }
     }
 
+    //What the user sees but this section is the select form where they can create their own build
     return (
         <>
             <h5>Create a Mage Build!</h5>
